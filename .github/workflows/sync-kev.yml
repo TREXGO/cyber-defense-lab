@@ -1,0 +1,44 @@
+name: Sync CISA KEV catalog
+
+on:
+  schedule:
+    # Daily at 06:17 UTC (offset from the hour to avoid cron congestion)
+    - cron: "17 6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-kev
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run offline tests
+        run: python -m unittest test_sync_kev -v
+
+      - name: Sync KEV catalog
+        run: python sync_kev.py
+
+      - name: Commit updated data (only if changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ README.md
+          if git diff --cached --quiet; then
+            echo "No KEV changes today."
+          else
+            git commit -m "Sync CISA KEV catalog ($(date -u +%Y-%m-%d))"
+            git push
+          fi
