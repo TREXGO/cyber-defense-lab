@@ -31,13 +31,13 @@ passive-only and permission-gated, for checking your own site.
 
 <!-- KEV-STATS:START -->
 
-- **Total KEV entries:** 1882
-- **Catalog version:** 2026.12.30
-- **Catalog date released:** 2026-12-30T15:51:05.4745Z
+- **Total KEV entries:** 1883
+- **Catalog version:** 2026.12.31
+- **Catalog date released:** 2026-12-31T16:00:17.7836Z
 - **Known ransomware campaign use:** 366
-- **Last synced:** 2026-12-31 14:41 UTC (live CISA fetch)
+- **Last synced:** 2027-01-01 15:05 UTC (live CISA fetch)
 
-**Entries by year added:** 2021: 311, 2022: 555, 2023: 187, 2024: 186, 2025: 245, 2026: 398
+**Entries by year added:** 2021: 311, 2022: 555, 2023: 187, 2024: 186, 2025: 245, 2026: 399
 
 **Top vendors by entries:** Microsoft (396), Cisco (106), Apple (99), Adobe (84), Google (78), Oracle (46), Apache (45), Ivanti (38), Fortinet (34), Linux (33)
 
