@@ -35,7 +35,7 @@ passive-only and permission-gated, for checking your own site.
 - **Catalog version:** 2026.12.31
 - **Catalog date released:** 2026-12-31T16:00:17.7836Z
 - **Known ransomware campaign use:** 366
-- **Last synced:** 2027-01-01 15:05 UTC (live CISA fetch)
+- **Last synced:** 2027-01-02 13:51 UTC (live CISA fetch)
 
 **Entries by year added:** 2021: 311, 2022: 555, 2023: 187, 2024: 186, 2025: 245, 2026: 399
 
